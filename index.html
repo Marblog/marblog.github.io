@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marblog · 全栈开发工程师</title>
+  <meta name="description" content="Marblog 的个人主页 —— 全栈开发工程师，专注工业智能化、振动诊断与微服务架构。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">M</span>
+        <span class="brand-text">Marblog<span class="dot">.</span></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#about">关于</a>
+        <a href="#skills">技能</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow"><span class="status-dot"></span> 开放合作 · 全栈开发</p>
+          <h1 class="hero-title">
+            你好，我是 <strong>Marblog</strong><br />
+            <span class="typing-wrap">我专注于 <span class="typing" id="typing">构建可靠的系统</span><span class="caret"></span></span>
+          </h1>
+          <p class="hero-desc">
+            一名全栈开发工程师，热爱把复杂问题拆解成清晰的架构。深耕工业智能化、设备振动诊断与微服务体系，
+            从后端服务到前端体验，从数据采集到云端部署，享受打通全链路的过程。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">查看项目 <span class="arrow">→</span></a>
+            <a class="btn btn-ghost" href="#contact">联系我</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/Marblog" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+            <a href="https://marblog.github.io" target="_blank" rel="noopener" aria-label="Blog">Blog</a>
+            <a href="mailto:1872149642@qq.com" aria-label="Email">Email</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="code-card">
+            <div class="code-head"><span></span><span></span><span></span><em>developer.ts</em></div>
+            <pre><code><span class="c-key">const</span> developer = {
+  <span class="c-prop">name</span>: <span class="c-str">'Marblog'</span>,
+  <span class="c-prop">role</span>: <span class="c-str">'Full-stack Engineer'</span>,
+  <span class="c-prop">focus</span>: [
+    <span class="c-str">'Industrial AI'</span>,
+    <span class="c-str">'Microservices'</span>,
+    <span class="c-str">'Vibration Diagnosis'</span>
+  ],
+  <span class="c-prop">available</span>: <span class="c-bool">true</span>
+};</code></pre>
+          </div>
+          <div class="float-badge badge-a">Kotlin &nbsp;·&nbsp; Spring Boot</div>
+          <div class="float-badge badge-b">Vue 3 &nbsp;·&nbsp; TypeScript</div>
+          <div class="float-badge badge-c">Go &nbsp;·&nbsp; Python</div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="向下滚动"><span></span></a>
+    </section>
+
+    <!-- 关于 -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01 / 关于</span>
+          <h2 class="section-title">写代码，也琢磨架构</h2>
+          <p class="section-lead">把工程问题想清楚，再动手实现——这是我坚持的工作方式。</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              我是一名全栈开发工程师，主要使用 <b>Kotlin / Java</b> 构建后端服务，用 <b>Vue 3 + TypeScript</b> 打造前端体验，
+              并借助 <b>Go</b> 与 <b>Python</b> 处理数据采集、诊断算法与高性能中间件。
+            </p>
+            <p>
+              过去几年，我主导过工业设备振动诊断系统的全栈重构、微服务平台的拆分与治理、以及多端数据采集链路的设计。
+              我关心代码质量，也在意系统在生产环境中的稳定与可观测性。
+            </p>
+            <div class="about-stats">
+              <div class="stat"><span class="stat-num" data-count="6">0</span><span class="stat-label">年开发经验</span></div>
+              <div class="stat"><span class="stat-num" data-count="20">0</span><span class="stat-label">+ 项目实践</span></div>
+              <div class="stat"><span class="stat-num" data-count="10">0</span><span class="stat-label">+ 技术栈</span></div>
+            </div>
+          </div>
+          <div class="about-cards">
+            <div class="info-card reveal">
+              <div class="info-icon">⌘</div>
+              <div><h3>全栈能力</h3><p>从数据库设计、API 到界面交互，独立交付完整产品。</p></div>
+            </div>
+            <div class="info-card reveal">
+              <div class="info-icon">◈</div>
+              <div><h3>架构思维</h3><p>关注解耦、可观测性与可维护性，做经得起演进的设计。</p></div>
+            </div>
+            <div class="info-card reveal">
+              <div class="info-icon">◎</div>
+              <div><h3>工业领域</h3><p>熟悉振动信号分析、设备状态监测与采集链路。</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 技能 -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">02 / 技能</span>
+          <h2 class="section-title">技术栈</h2>
+          <p class="section-lead">覆盖后端、前端、数据以及 DevOps 的完整工具链。</p>
+        </div>
+        <div class="skill-groups">
+          <div class="skill-group reveal">
+            <h3><span class="sg-dot" style="--dot:#2563eb"></span>后端 & 服务</h3>
+            <div class="chips">
+              <span class="chip">Kotlin</span><span class="chip">Java</span><span class="chip">Spring Boot</span>
+              <span class="chip">Spring Cloud</span><span class="chip">Go</span><span class="chip">Python</span>
+              <span class="chip">MySQL</span><span class="chip">Redis</span><span class="chip">Kafka</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="sg-dot" style="--dot:#0891b2"></span>前端 & 体验</h3>
+            <div class="chips">
+              <span class="chip">Vue 3</span><span class="chip">TypeScript</span><span class="chip">Vite</span>
+              <span class="chip">Ant Design Vue</span><span class="chip">Pinia</span><span class="chip">Highcharts</span>
+              <span class="chip">HTML / CSS</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="sg-dot" style="--dot:#7c3aed"></span>数据 & 智能化</h3>
+            <div class="chips">
+              <span class="chip">TDengine</span><span class="chip">振动信号分析</span><span class="chip">包络解调</span>
+              <span class="chip">MQTT</span><span class="chip">数据采集</span><span class="chip">EMD 分解</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="sg-dot" style="--dot:#059669"></span>DevOps & 工具</h3>
+            <div class="chips">
+              <span class="chip">Docker / Compose</span><span class="chip">Nginx</span><span class="chip">Nacos</span>
+              <span class="chip">Git / CI·CD</span><span class="chip">Linux</span><span class="chip">Gradle</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 项目 -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">03 / 项目</span>
+          <h2 class="section-title">精选作品</h2>
+          <p class="section-lead">一些让我投入大量精力、也学到最多的项目。</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-top"><span class="project-tag">工业智能化</span><span class="project-year">2024 — 至今</span></div>
+            <h3>善观 2.0 · 振动诊断系统</h3>
+            <p>面向工业设备的状态监测与故障诊断平台，涵盖测点管理、精密诊断分析与报警规则，打通 MQTT → Kafka → TDengine 采集链路。</p>
+            <div class="project-stack"><span>Kotlin</span><span>Vue 3</span><span>Python</span><span>Go</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-top"><span class="project-tag">微服务架构</span><span class="project-year">2025 — 至今</span></div>
+            <h3>Worldtech Platform</h3>
+            <p>将单体系统重构为微服务架构，覆盖网关鉴权、服务注册发现、配置中心与自动化部署，提升系统的可维护性与扩展性。</p>
+            <div class="project-stack"><span>Spring Cloud</span><span>Docker</span><span>Nacos</span><span>Kotlin</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-top"><span class="project-tag">全栈应用</span><span class="project-year">2023 — 至今</span></div>
+            <h3>Transmission 监测系统</h3>
+            <p>多端数据与指标管理应用，包含 Vue 3 + TypeScript 单页应用、微信小程序以及 Docker 化后端部署。</p>
+            <div class="project-stack"><span>Vue 3</span><span>TypeScript</span><span>小程序</span><span>Docker</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-top"><span class="project-tag">工具 & 效率</span><span class="project-year">长期维护</span></div>
+            <h3>MarsDelFile 清理服务</h3>
+            <p>面向长期运行的文件夹清理工具，支持按日期规则归档与永久删除，从脚本演进为 Windows 服务与独立可执行文件。</p>
+            <div class="project-stack"><span>Windows Service</span><span>Go</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-inner reveal">
+        <div class="section-head contact-head">
+          <span class="section-index">04 / 联系</span>
+          <h2 class="section-title">保持联系</h2>
+          <p class="section-lead">欢迎交流技术、探讨合作，或者只是打个招呼。</p>
+        </div>
+        <div class="contact-links">
+          <a class="contact-link" href="https://github.com/Marblog" target="_blank" rel="noopener">
+            <span class="contact-icon">GH</span>
+            <span class="contact-meta"><strong>GitHub</strong><small>github.com/Marblog</small></span>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a class="contact-link" href="https://majie.tech" target="_blank" rel="noopener">
+            <span class="contact-icon">BLOG</span>
+            <span class="contact-meta"><strong>个人博客</strong><small>majie.tech</small></span>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a class="contact-link" href="mailto:1872149642@qq.com">
+            <span class="contact-icon">@</span>
+            <span class="contact-meta"><strong>邮箱</strong><small>1872149642@qq.com</small></span>
+            <span class="contact-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Marblog. Built with care.</span>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
