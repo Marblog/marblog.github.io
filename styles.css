@@ -186,23 +186,6 @@ img { max-width: 100%; }
 }
 .chip:hover { background: var(--brand-soft); border-color: #cfe0ff; color: var(--brand); transform: translateY(-2px); }
 
-/* 项目 */
-.project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-.project-card {
-  padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff;
-  transition: 0.28s; position: relative; overflow: hidden;
-}
-.project-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--brand), var(--accent)); transform: scaleX(0); transform-origin: left; transition: transform 0.35s; }
-.project-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: #d5e3ff; }
-.project-card:hover::before { transform: scaleX(1); }
-.project-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
-.project-tag { font-size: 0.72rem; font-weight: 700; color: var(--brand); background: var(--brand-soft); padding: 5px 11px; border-radius: 6px; }
-.project-year { font-family: var(--mono); font-size: 0.74rem; color: var(--ink-faint); }
-.project-card h3 { margin: 0 0 12px; font-size: 1.25rem; letter-spacing: -0.01em; }
-.project-card p { margin: 0 0 20px; color: var(--ink-soft); font-size: 0.93rem; }
-.project-stack { display: flex; flex-wrap: wrap; gap: 8px; }
-.project-stack span { font-family: var(--mono); font-size: 0.74rem; color: var(--ink-faint); padding: 4px 9px; border: 1px solid var(--line); border-radius: 6px; }
-
 /* 联系 */
 .contact-inner { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 60px; align-items: center; }
 .contact-head { margin-bottom: 0; }
@@ -257,7 +240,7 @@ img { max-width: 100%; }
   .hero { padding: 70px 0 80px; }
   .hero-title { font-size: 1.9rem; }
   .section { padding: 70px 0; }
-  .skill-groups, .project-grid { grid-template-columns: 1fr; }
+  .skill-groups { grid-template-columns: 1fr; }
   .about-stats { gap: 24px; }
   .badge-b { left: 0; }
   .footer-inner { flex-direction: column; gap: 10px; }

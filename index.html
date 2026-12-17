@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Marblog · 全栈开发工程师</title>
-  <meta name="description" content="Marblog 的个人主页 —— 全栈开发工程师，专注工业智能化、振动诊断与微服务架构。" />
+  <title>Majie · 全栈开发工程师</title>
+  <meta name="description" content="Majie 的个人主页 —— 全栈开发工程师，专注后端架构、前端工程化与工业智能化。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -14,12 +14,11 @@
     <div class="container nav-inner">
       <a class="brand" href="#top">
         <span class="brand-mark">M</span>
-        <span class="brand-text">Marblog<span class="dot">.</span></span>
+        <span class="brand-text">Majie<span class="dot">.</span></span>
       </a>
       <nav class="nav" id="nav">
         <a href="#about">关于</a>
         <a href="#skills">技能</a>
-        <a href="#projects">项目</a>
         <a href="#contact">联系</a>
       </nav>
       <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
@@ -36,7 +35,7 @@
         <div class="hero-content">
           <p class="hero-eyebrow"><span class="status-dot"></span> 开放合作 · 全栈开发</p>
           <h1 class="hero-title">
-            你好，我是 <strong>Marblog</strong><br />
+            你好，我是 <strong>Majie</strong><br />
             <span class="typing-wrap">我专注于 <span class="typing" id="typing">构建可靠的系统</span><span class="caret"></span></span>
           </h1>
           <p class="hero-desc">
@@ -44,7 +43,7 @@
             从后端服务到前端体验，从数据采集到云端部署，享受打通全链路的过程。
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">查看项目 <span class="arrow">→</span></a>
+            <a class="btn btn-primary" href="#skills">了解技能 <span class="arrow">→</span></a>
             <a class="btn btn-ghost" href="#contact">联系我</a>
           </div>
           <div class="hero-socials">
@@ -57,7 +56,7 @@
           <div class="code-card">
             <div class="code-head"><span></span><span></span><span></span><em>developer.ts</em></div>
             <pre><code><span class="c-key">const</span> developer = {
-  <span class="c-prop">name</span>: <span class="c-str">'Marblog'</span>,
+  <span class="c-prop">name</span>: <span class="c-str">'Majie'</span>,
   <span class="c-prop">role</span>: <span class="c-str">'Full-stack Engineer'</span>,
   <span class="c-prop">focus</span>: [
     <span class="c-str">'Industrial AI'</span>,
@@ -90,7 +89,7 @@
               并借助 <b>Go</b> 与 <b>Python</b> 处理数据采集、诊断算法与高性能中间件。
             </p>
             <p>
-              过去几年，我主导过工业设备振动诊断系统的全栈重构、微服务平台的拆分与治理、以及多端数据采集链路的设计。
+              过去几年，我持续深耕后端服务架构、微服务治理与多端应用开发，积累了从设计到落地的完整工程经验。
               我关心代码质量，也在意系统在生产环境中的稳定与可观测性。
             </p>
             <div class="about-stats">
@@ -160,48 +159,11 @@
       </div>
     </section>
 
-    <!-- 项目 -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-index">03 / 项目</span>
-          <h2 class="section-title">精选作品</h2>
-          <p class="section-lead">一些让我投入大量精力、也学到最多的项目。</p>
-        </div>
-        <div class="project-grid">
-          <article class="project-card reveal">
-            <div class="project-top"><span class="project-tag">工业智能化</span><span class="project-year">2024 — 至今</span></div>
-            <h3>善观 2.0 · 振动诊断系统</h3>
-            <p>面向工业设备的状态监测与故障诊断平台，涵盖测点管理、精密诊断分析与报警规则，打通 MQTT → Kafka → TDengine 采集链路。</p>
-            <div class="project-stack"><span>Kotlin</span><span>Vue 3</span><span>Python</span><span>Go</span></div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-top"><span class="project-tag">微服务架构</span><span class="project-year">2025 — 至今</span></div>
-            <h3>Worldtech Platform</h3>
-            <p>将单体系统重构为微服务架构，覆盖网关鉴权、服务注册发现、配置中心与自动化部署，提升系统的可维护性与扩展性。</p>
-            <div class="project-stack"><span>Spring Cloud</span><span>Docker</span><span>Nacos</span><span>Kotlin</span></div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-top"><span class="project-tag">全栈应用</span><span class="project-year">2023 — 至今</span></div>
-            <h3>Transmission 监测系统</h3>
-            <p>多端数据与指标管理应用，包含 Vue 3 + TypeScript 单页应用、微信小程序以及 Docker 化后端部署。</p>
-            <div class="project-stack"><span>Vue 3</span><span>TypeScript</span><span>小程序</span><span>Docker</span></div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-top"><span class="project-tag">工具 & 效率</span><span class="project-year">长期维护</span></div>
-            <h3>MarsDelFile 清理服务</h3>
-            <p>面向长期运行的文件夹清理工具，支持按日期规则归档与永久删除，从脚本演进为 Windows 服务与独立可执行文件。</p>
-            <div class="project-stack"><span>Windows Service</span><span>Go</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- 联系 -->
     <section class="section section-alt" id="contact">
       <div class="container contact-inner reveal">
         <div class="section-head contact-head">
-          <span class="section-index">04 / 联系</span>
+          <span class="section-index">03 / 联系</span>
           <h2 class="section-title">保持联系</h2>
           <p class="section-lead">欢迎交流技术、探讨合作，或者只是打个招呼。</p>
         </div>
@@ -228,7 +190,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© <span id="year"></span> Marblog. Built with care.</span>
+      <span>© <span id="year"></span> Majie. Built with care.</span>
       <a href="#top">回到顶部 ↑</a>
     </div>
   </footer>
